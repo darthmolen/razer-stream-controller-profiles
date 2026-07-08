@@ -1,0 +1,2488 @@
+{
+  "$type": "Loupedeck.Service.ApplicationProfile, LoupedeckService",
+  "name": "C7176DEFE35149E2AC5CD2631A050D65",
+  "profileFlags": "None",
+  "displayName": "StarCitizen",
+  "description": null,
+  "deviceType": "Loupedeck50",
+  "applicationName": "starcitizen",
+  "nativePluginName": null,
+  "hasNativePlugin": false,
+  "additionalNativePluginNames": [
+    "DefaultWin",
+    "ObsStudio",
+    "Twitch"
+  ],
+  "lastModifiedTimeUtc": "2025-01-19T08:37:42.1208191Z",
+  "profileSettings": {
+    "$type": "Loupedeck.DictionaryNoCase`1[[System.String, System.Private.CoreLib]], PluginApi",
+    "hiddenPluginNames": "Twitch,ObsStudio"
+  },
+  "actionImages90": null,
+  "actionImages60": null,
+  "wheelImages": null,
+  "actionColors": null,
+  "layout": {
+    "$type": "Loupedeck.Service.ProfileLayout20, LoupedeckService",
+    "deviceType": "Loupedeck50",
+    "profileFlags": "None",
+    "layoutModes": [
+      {
+        "$type": "Loupedeck.Service.ProfileLayoutMode20, LoupedeckService",
+        "deviceType": "Loupedeck50",
+        "modeName": "main",
+        "parentModeName": null,
+        "actions": null,
+        "dynamicButtonPages": null,
+        "dynamicEncoderPages": null,
+        "touchPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "A7680FAF112848C2A5B2F663B99AB342",
+            "displayName": "Touch Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___D0ADD8D719B042BB8F290E34FD4D275C",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___A38B688141C04F798A06530DA2A72CC4",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___928A039D09A84F6288ADF655EA10D60A",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___B3AB30D91C65413D878D5DBEE98E44E3",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___0424FBA7FF1A4ED7BF31A068C411A101",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___7C4D0FB276A64CDDA37B36AED0C6C5D0",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___0FD2BB230C1C474AAA1765F97309526A",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___ED88EE5894F74E7FBC9268763C31D478",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___34DDF52F9E9249AB800D416695029669",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___24972A90D12A44E79AED914A9314A7D9",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___E733F33047794909817815CA6E88B0F1",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "9B5DF95A141D43ECB283EF15012EE7A9",
+            "displayName": "On-Foot",
+            "description": "",
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___45FAC2773FCC4DB2A9A2DBA5D8DF5ED8",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___E6C07E59856D493990246075A1A87E74",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___11D8EB5BD0C14BBAAC770E895173722B",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___93A86600673A4E5EA42A7851390BEE48",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___BBEA6579D2E74EC0A5C270F5B6744D78",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___97FF730446BC4CE48A9B14D6C036EF5D",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___F524416AB5874DD58CE182DABD005851",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___05836F99B30445A898CE5A19E338A098",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___695E3601B51644D392F5B6B881B9724C",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___8ED040E48FBE40619030A15C6556CE26",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___ED06C2123A03478590BCFCC38DC4CD9E",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "D3F21497DDB5457E83E350DC79B2705F",
+            "displayName": "Touch Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ChangeWorkspace___Main|DC5372AC3923469FA2BBE62BECC13FE2",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ChangeWorkspace___main|C7B7254EFDAD46D894A4BAD523EA20D3",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ChangeWorkspace___main|2AF216B526164345B119A6376CAFA71B",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "7D5789555AEE49D9B6B0E3EED4AA7792",
+            "displayName": "On Foot - General",
+            "description": "",
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___0550D70450084CE2869767B283F03F9C",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___7F88FCFDE4B7469EA895C56BFD79F0D4",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___16C7CED5EE1548228AAB3A5FA0FFC7AE",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___7849CF5AA1EC46EEB8C943C86FB381C1",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___07E2C3562CA74FFE81319EFEF4C2BC7B",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___C833C0E5FDF14DC5A386747A26EC77C1",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___8E51F0A9FAA340D087CF7145F203D152",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___5B2899E18A2849A4B98BBDB211E02EA3",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___592E76DEA8F343DE90BD668EAE310A82",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___E733F33047794909817815CA6E88B0F1",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___CA90D8C690C2487D8F2DADA1ACD3DA3C",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___C490B868A220438B999386A0AE6244E5",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___6727556B6A2946BC9C63E0BEE5556456",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___28F88C73D6B64769A3225EB5451AACE8",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@Macro___1A71FC5C12AE4D81A688632F45FAB434",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "94F70BEDA5AE455B93223D1F13F82AA3",
+            "displayName": "On Foot - Page 2",
+            "description": "",
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___45FAC2773FCC4DB2A9A2DBA5D8DF5ED8",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___E6C07E59856D493990246075A1A87E74",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___53CA56A8BCE04EFE88F2C35403DD1C52",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___07DA83A1278F4EC4B63C85013EDD398B",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___E5FD8CBCE97D4A6CBF90621489DB80A6",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "FB0955F1381C4C23B9D7AAC6C755F7B8",
+            "displayName": "Touch Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___27D194C7BF9B4021A0151AFC486E5659",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___8C59BE5D6A3C4C8C992AC1F3BECAEA0C",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___C2C82F44D5F1410781BE58123EB50262",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___CEAAD110DD0A4787B791296DED70A890",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___91AEEEC7846B4165B5A8C73D8536E5F8",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___BF31CBB94A9048939585DAF9A0631D54",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___BF0134B00F8D4EA7B1CC3063D0568312",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___19971A9CC9E1428C9CD1A4D60D06EF8E",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___24972A90D12A44E79AED914A9314A7D9",
+                "fnPressAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___34DDF52F9E9249AB800D416695029669",
+                "fnPressAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          }
+        ],
+        "encoderPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "F6F79BFC773F4942AA3FF50DD7AD47DF",
+            "displayName": "Dial Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@MouseClick",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@MouseWheel",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___19971A9CC9E1428C9CD1A4D60D06EF8E",
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "8119695E5B3742CB94E1CEF89C8E18BF",
+            "displayName": "Drehreglerseite (2)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "07DEFFB5AEFC4E3081ECB4F9A0358E99",
+            "displayName": "Dial Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@MouseClick",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@MouseWheel",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@ProfileAction___FD68DF4E64FB4BEE8AC0FAEED8E92AF7",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "3DF3F979BEA540FAB8B2579012910849",
+            "displayName": "Movement",
+            "description": "",
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___53CA56A8BCE04EFE88F2C35403DD1C52",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@MacroAdjustment___EB0A27D7836B44389FF0788F7D0D8343",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@MacroAdjustment___2343FF7B39B744FC8B4ECF34C907DD6D",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "C30B4A99E86843FC87AD2E5B75946FD7",
+            "displayName": "Drehreglerseite (2)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+            "name": "DC3C94FF580D477ABBF84718FEFF748A",
+            "displayName": "Dial Page (1)",
+            "description": null,
+            "controls": [
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___BF95D0DD7416437B95DFEB5D94DDE870",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@ProfileAction___07EE88A5D42948B993B6E61C2C219783",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": "$@Generic___@ProfileAction___4D32C5F55B55465499E8CC47B0B03252",
+                "fnPressAction": null,
+                "rotateAction": "$@Generic___@ProfileAction___D38CF98F8D5641B8B81BC80374B7B067",
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              },
+              {
+                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                "pressAction": null,
+                "fnPressAction": null,
+                "rotateAction": null,
+                "fnRotateAction": null
+              }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+          }
+        ],
+        "wheelPages": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+            "name": "916092A36AA74B7B9D20B901BD0BC00F",
+            "displayName": "Clock",
+            "description": null,
+            "templateName": "WheelToolAnalogClock",
+            "parameters": {
+              "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+              "actions": "$@Generic___@ButtonClock",
+              "adjustment": "$@Generic___@MouseWheel"
+            }
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+            "name": "C0216B3FDEC74584BF41E9CDC6151209",
+            "displayName": "Clock",
+            "description": null,
+            "templateName": "WheelToolAnalogClock",
+            "parameters": {
+              "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+              "actions": "$@Generic___@ButtonClock",
+              "adjustment": "$@Generic___@MouseWheel"
+            }
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+            "name": "35198A6A28F64B029BF51A7BE889EE47",
+            "displayName": "Clock",
+            "description": null,
+            "templateName": "WheelToolAnalogClock",
+            "parameters": {
+              "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+              "actions": "$@Generic___@ButtonClock",
+              "adjustment": "$@Generic___@MouseWheel"
+            }
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+            "name": "39E64E92D7754828AE4787435BC40E5D",
+            "displayName": "Clock",
+            "description": null,
+            "templateName": "WheelToolAnalogClock",
+            "parameters": {
+              "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+              "actions": "$@Generic___@ButtonClock",
+              "adjustment": "$@Generic___@MouseWheel"
+            }
+          }
+        ],
+        "workspaces": [
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+            "name": "C7B7254EFDAD46D894A4BAD523EA20D3",
+            "displayName": "FLIGHT",
+            "description": "",
+            "touchPageNames": [
+              "A7680FAF112848C2A5B2F663B99AB342",
+              "9B5DF95A141D43ECB283EF15012EE7A9"
+            ],
+            "encoderPageNames": [
+              "F6F79BFC773F4942AA3FF50DD7AD47DF",
+              "8119695E5B3742CB94E1CEF89C8E18BF"
+            ],
+            "wheelPageNames": [
+              "916092A36AA74B7B9D20B901BD0BC00F"
+            ],
+            "activationActions": []
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+            "name": "9CC786D55B0A49AF81F48BD2C6EC5173",
+            "displayName": "HOME",
+            "description": null,
+            "touchPageNames": [
+              "D3F21497DDB5457E83E350DC79B2705F"
+            ],
+            "encoderPageNames": [
+              "07DEFFB5AEFC4E3081ECB4F9A0358E99"
+            ],
+            "wheelPageNames": [
+              "C0216B3FDEC74584BF41E9CDC6151209"
+            ],
+            "activationActions": []
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+            "name": "DC5372AC3923469FA2BBE62BECC13FE2",
+            "displayName": "ON-FOOT",
+            "description": null,
+            "touchPageNames": [
+              "7D5789555AEE49D9B6B0E3EED4AA7792",
+              "94F70BEDA5AE455B93223D1F13F82AA3"
+            ],
+            "encoderPageNames": [
+              "3DF3F979BEA540FAB8B2579012910849",
+              "C30B4A99E86843FC87AD2E5B75946FD7"
+            ],
+            "wheelPageNames": [
+              "35198A6A28F64B029BF51A7BE889EE47"
+            ],
+            "activationActions": []
+          },
+          {
+            "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+            "name": "2AF216B526164345B119A6376CAFA71B",
+            "displayName": "SALVAGE",
+            "description": "",
+            "touchPageNames": [
+              "FB0955F1381C4C23B9D7AAC6C755F7B8"
+            ],
+            "encoderPageNames": [
+              "DC3C94FF580D477ABBF84718FEFF748A"
+            ],
+            "wheelPageNames": [
+              "39E64E92D7754828AE4787435BC40E5D"
+            ],
+            "activationActions": []
+          }
+        ],
+        "homeWorkspaceName": "9CC786D55B0A49AF81F48BD2C6EC5173"
+      }
+    ],
+    "roundPage": {
+      "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+      "name": "4881B5477CFA431B9E6EA2FAD0094ADF",
+      "displayName": "",
+      "description": null,
+      "controls": [
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$@Generic___@NextEncoderPage",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$@Generic___@ChangeWorkspace___Main|9CC786D55B0A49AF81F48BD2C6EC5173",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$@Generic___@ProfileAction___FD68DF4E64FB4BEE8AC0FAEED8E92AF7",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": "$@Generic___@NextTouchPage",
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        }
+      ],
+      "dynamicPageName": null,
+      "dynamicPagePluginName": null,
+      "dynamicPageNumber": 0
+    },
+    "squarePage": {
+      "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+      "name": "D777327CA5564E0D9E546BC24216C408",
+      "displayName": "",
+      "description": null,
+      "controls": [
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        },
+        {
+          "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+          "pressAction": null,
+          "fnPressAction": null
+        }
+      ],
+      "dynamicPageName": null,
+      "dynamicPagePluginName": null,
+      "dynamicPageNumber": 0
+    }
+  },
+  "macroCommands": [
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "A259EAF1915A46D0A9CD8DBD943ED5AF",
+      "displayName": "Standard Actions",
+      "description": "",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": true,
+      "isMultiState": false,
+      "actions": [
+        "$@Generic___@TypeText___"
+      ],
+      "actionEditorCommands": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "562713DD11D342B6A0E5B54FA83F86D8",
+      "displayName": "___GROUP___",
+      "description": "",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "isMultiState": false,
+      "actions": [],
+      "actionEditorCommands": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "1348A483478E4DF58A0445563DBD54BD",
+      "displayName": "___GROUP___",
+      "description": "",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "isMultiState": false,
+      "actions": [],
+      "actionEditorCommands": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "E0F008F9FC0743F1BE1DDB3B3FFF5AB2",
+      "displayName": "___GROUP___",
+      "description": "",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "isMultiState": false,
+      "actions": [],
+      "actionEditorCommands": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "1A71FC5C12AE4D81A688632F45FAB434",
+      "displayName": "Made by the Community - Matrix",
+      "description": "",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": true,
+      "isMultiState": false,
+      "actions": [
+        "$@Generic___@TypeText___"
+      ],
+      "actionEditorCommands": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "0780B8D62E434A57B8A00865A9325BBB",
+      "displayName": "___GROUP___",
+      "description": "",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "isMultiState": false,
+      "actions": [],
+      "actionEditorCommands": []
+    }
+  ],
+  "macroAdjustments": [
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroAdjustment, LoupedeckService",
+      "isCommand": false,
+      "name": "EB0A27D7836B44389FF0788F7D0D8343",
+      "displayName": "Move Speed wheel",
+      "description": "",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "actionsBefore": [
+        ""
+      ],
+      "actionsLeft": [
+        "$@Generic___@ProfileAction___B8D418F072FF4F7AB311A1A8149DD229"
+      ],
+      "actionsRight": [
+        "$@Generic___@ProfileAction___B8D418F072FF4F7AB311A1A8149DD229"
+      ],
+      "actionsReset": []
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileMacroAdjustment, LoupedeckService",
+      "isCommand": false,
+      "name": "2343FF7B39B744FC8B4ECF34C907DD6D",
+      "displayName": "Weapon Zeroing",
+      "description": "",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "supportedOs": "All",
+      "supportedModes": [
+        "main"
+      ],
+      "showAsSingleAction": false,
+      "actionsBefore": [
+        ""
+      ],
+      "actionsLeft": [
+        "$@Generic___@KeyboardShortcut___PageDown"
+      ],
+      "actionsRight": [
+        "$@Generic___@KeyboardShortcut___PageUp"
+      ],
+      "actionsReset": []
+    }
+  ],
+  "profileCommands": [],
+  "profileAdjustments": [],
+  "conversionHistory": "2024-12-16T17:34:29.4706883Z q 6.0.1.20838\r\n2024-12-21T06:35:21.6163772Z q 6.0.1.20838\r\n2024-12-27T17:13:34.2533791Z q 6.0.1.20838\r\n",
+  "profileActions": [
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___D0ADD8D719B042BB8F290E34FD4D275C",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "ControlOrCommand+AltOrOption+KeyR___67568647___Ctrl+Alt+R___win-82#¤%&+?130#¤%&+?67568647#¤%&+?19"
+        },
+        "count": 1
+      },
+      "displayName": "Flight RDY",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___928A039D09A84F6288ADF655EA10D60A",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyK___67568647___K___win-75#¤%&+?0#¤%&+?67568647#¤%&+?37"
+        },
+        "count": 1
+      },
+      "displayName": "VTOL",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___B3AB30D91C65413D878D5DBEE98E44E3",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyN___67568647___N___win-78#¤%&+?0#¤%&+?67568647#¤%&+?49"
+        },
+        "count": 1
+      },
+      "displayName": "Gear",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___0424FBA7FF1A4ED7BF31A068C411A101",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyK___67568647___Alt+K___win-75#¤%&+?2#¤%&+?67568647#¤%&+?37"
+        },
+        "count": 1
+      },
+      "displayName": "Reconfigure",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___7C4D0FB276A64CDDA37B36AED0C6C5D0",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyC___67568647___C___win-67#¤%&+?0#¤%&+?67568647#¤%&+?46"
+        },
+        "count": 1
+      },
+      "displayName": "Coupled M.",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___0FD2BB230C1C474AAA1765F97309526A",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyN___67568647___Alt+N___win-78#¤%&+?2#¤%&+?67568647#¤%&+?49"
+        },
+        "count": 1
+      },
+      "displayName": "Request Landing",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___A38B688141C04F798A06530DA2A72CC4",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyU___67568647___U___win-85#¤%&+?0#¤%&+?67568647#¤%&+?22"
+        },
+        "count": 1
+      },
+      "displayName": "Power Off",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___34DDF52F9E9249AB800D416695029669",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyZ___67568647___Z___win-90#¤%&+?0#¤%&+?67568647#¤%&+?21"
+        },
+        "count": 1
+      },
+      "displayName": "Exit Seat",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___FD68DF4E64FB4BEE8AC0FAEED8E92AF7",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyF___67568647___F___win-70#¤%&+?0#¤%&+?67568647#¤%&+?33"
+        },
+        "count": 1
+      },
+      "displayName": "USE",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___0550D70450084CE2869767B283F03F9C",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key1___67568647___1___win-49#¤%&+?0#¤%&+?67568647#¤%&+?2"
+        },
+        "count": 1
+      },
+      "displayName": "1st Primary Weapon",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___7F88FCFDE4B7469EA895C56BFD79F0D4",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key2___67568647___2___win-50#¤%&+?0#¤%&+?67568647#¤%&+?3"
+        },
+        "count": 1
+      },
+      "displayName": "2nd Primary Weapon",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___16C7CED5EE1548228AAB3A5FA0FFC7AE",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key3___67568647___3___win-51#¤%&+?0#¤%&+?67568647#¤%&+?4"
+        },
+        "count": 1
+      },
+      "displayName": "Sidearm",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___7849CF5AA1EC46EEB8C943C86FB381C1",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key4___67568647___4___win-52#¤%&+?0#¤%&+?67568647#¤%&+?5"
+        },
+        "count": 1
+      },
+      "displayName": "Consumable",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___07E2C3562CA74FFE81319EFEF4C2BC7B",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key6___67568647___6___win-54#¤%&+?0#¤%&+?67568647#¤%&+?7"
+        },
+        "count": 1
+      },
+      "displayName": "Unarmed",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___C833C0E5FDF14DC5A386747A26EC77C1",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Key5___67568647___5___win-53#¤%&+?0#¤%&+?67568647#¤%&+?6"
+        },
+        "count": 1
+      },
+      "displayName": "Gadget",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___8E51F0A9FAA340D087CF7145F203D152",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyB___67568647___B___win-66#¤%&+?0#¤%&+?67568647#¤%&+?48"
+        },
+        "count": 1
+      },
+      "displayName": "Fire Mode",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___5B2899E18A2849A4B98BBDB211E02EA3",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyU___67568647___U___win-85#¤%&+?0#¤%&+?67568647#¤%&+?22"
+        },
+        "count": 1
+      },
+      "displayName": "Underbarrel",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___E733F33047794909817815CA6E88B0F1",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "F1___67568647___F1___win-112#¤%&+?0#¤%&+?67568647#¤%&+?59"
+        },
+        "count": 1
+      },
+      "displayName": "Mobi Glass",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___592E76DEA8F343DE90BD668EAE310A82",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyV___67568647___V___win-86#¤%&+?0#¤%&+?67568647#¤%&+?47"
+        },
+        "count": 1
+      },
+      "displayName": "Melee",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___CA90D8C690C2487D8F2DADA1ACD3DA3C",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyT___67568647___T___win-84#¤%&+?0#¤%&+?67568647#¤%&+?20"
+        },
+        "count": 1
+      },
+      "displayName": "Light",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___C490B868A220438B999386A0AE6244E5",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyH___67568647___H___win-72#¤%&+?0#¤%&+?67568647#¤%&+?35"
+        },
+        "count": 1
+      },
+      "displayName": "Temp Helmet",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___6727556B6A2946BC9C63E0BEE5556456",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyX___67568647___Alt+X___win-88#¤%&+?2#¤%&+?67568647#¤%&+?45"
+        },
+        "count": 1
+      },
+      "displayName": "Wipe Visor",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___28F88C73D6B64769A3225EB5451AACE8",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "F4___67568647___F4___win-115#¤%&+?0#¤%&+?67568647#¤%&+?62"
+        },
+        "count": 1
+      },
+      "displayName": "3rd Person View",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileAdjustment, LoupedeckService",
+      "isCommand": false,
+      "name": "$@Generic___@ProfileAction___B8D418F072FF4F7AB311A1A8149DD229",
+      "templateActionName": "$@Generic___@MouseWheelExt",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "isHorizontalWheel": "",
+          "isInverted": "",
+          "keyboardKey": ""
+        },
+        "count": 3
+      },
+      "displayName": "Move speed +/-",
+      "description": "Control horizontal and vertical mouse scroll.",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "hasReset": false,
+      "resetCommandName": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___53CA56A8BCE04EFE88F2C35403DD1C52",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Back___67568647___Back___win-8#¤%&+?0#¤%&+?67568647#¤%&+?14"
+        },
+        "count": 1
+      },
+      "displayName": "Rescue",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC On-Foot",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___07DA83A1278F4EC4B63C85013EDD398B",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Back___67568647___Back___win-8#¤%&+?0#¤%&+?67568647#¤%&+?14"
+        },
+        "count": 1
+      },
+      "displayName": "Respawn",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___ED88EE5894F74E7FBC9268763C31D478",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyB___67568647___B___win-66#¤%&+?0#¤%&+?67568647#¤%&+?48"
+        },
+        "count": 1
+      },
+      "displayName": "Mastermode",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___24972A90D12A44E79AED914A9314A7D9",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyL___67568647___L___win-76#¤%&+?0#¤%&+?67568647#¤%&+?38"
+        },
+        "count": 1
+      },
+      "displayName": "Light",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___19971A9CC9E1428C9CD1A4D60D06EF8E",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Tab___67568647___Tab___"
+        },
+        "count": 1
+      },
+      "displayName": "Ping",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___45FAC2773FCC4DB2A9A2DBA5D8DF5ED8",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Oem1___67568647___Ü___win-186#¤%&+?0#¤%&+?67568647#¤%&+?26"
+        },
+        "count": 1
+      },
+      "displayName": "Accept",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___E6C07E59856D493990246075A1A87E74",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "Equals___67568647___+___win-187#¤%&+?0#¤%&+?67568647#¤%&+?27"
+        },
+        "count": 1
+      },
+      "displayName": "Deny",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___E5FD8CBCE97D4A6CBF90621489DB80A6",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyZ___67568647___Z___win-90#¤%&+?0#¤%&+?67568647#¤%&+?21"
+        },
+        "count": 1
+      },
+      "displayName": "Stand up",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC General",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileAdjustment, LoupedeckService",
+      "isCommand": false,
+      "name": "$@Generic___@ProfileAction___07EE88A5D42948B993B6E61C2C219783",
+      "templateActionName": "$@Generic___@MouseWheelExt",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "isHorizontalWheel": "",
+          "isInverted": "",
+          "keyboardKey": ""
+        },
+        "count": 3
+      },
+      "displayName": "Tractor Beam Range",
+      "description": "Control horizontal and vertical mouse scroll.",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "hasReset": false,
+      "resetCommandName": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___8C59BE5D6A3C4C8C992AC1F3BECAEA0C",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyA___67568647___Alt+A___win-65#¤%&+?2#¤%&+?67568647#¤%&+?30"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Toggle Fire Left",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___C2C82F44D5F1410781BE58123EB50262",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyD___67568647___Alt+D___win-68#¤%&+?2#¤%&+?67568647#¤%&+?32"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Toggle Fire Right",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___91AEEEC7846B4165B5A8C73D8536E5F8",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyW___67568647___Alt+W___win-87#¤%&+?2#¤%&+?67568647#¤%&+?17"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Toggle Fracture",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___27D194C7BF9B4021A0151AFC486E5659",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyS___67568647___Alt+S___win-83#¤%&+?2#¤%&+?67568647#¤%&+?31"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Toggle both",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___BF0134B00F8D4EA7B1CC3063D0568312",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+Shift+KeyS___67568647___Alt+Shift+S___win-83#¤%&+?6#¤%&+?67568647#¤%&+?31"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Head Focus all",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___4D32C5F55B55465499E8CC47B0B03252",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyG___67568647___G___win-71#¤%&+?0#¤%&+?67568647#¤%&+?34"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Gimbal",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___BF95D0DD7416437B95DFEB5D94DDE870",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+KeyG___67568647___Alt+G___win-71#¤%&+?2#¤%&+?67568647#¤%&+?34"
+        },
+        "count": 1
+      },
+      "displayName": "Salvage Gimbal Reset",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileAdjustment, LoupedeckService",
+      "isCommand": false,
+      "name": "$@Generic___@ProfileAction___D38CF98F8D5641B8B81BC80374B7B067",
+      "templateActionName": "$@Generic___@MouseWheelExt",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "isHorizontalWheel": "",
+          "isInverted": "",
+          "keyboardKey": "Shift+None___67568647___Shift___"
+        },
+        "count": 3
+      },
+      "displayName": "Salvage Beam Spacing rel.",
+      "description": "Control horizontal and vertical mouse scroll.",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "hasReset": false,
+      "resetCommandName": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___CEAAD110DD0A4787B791296DED70A890",
+      "templateActionName": "$@Generic___@MouseClickExt",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "mouseButtonType": "Right",
+          "keyboardKey": "",
+          "isDoubleClick": ""
+        },
+        "count": 3
+      },
+      "displayName": "Salvage Cycle Heads",
+      "description": "Simulate mouse clicks with a press of a button.",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___BF31CBB94A9048939585DAF9A0631D54",
+      "templateActionName": "$@Generic___@MouseClickExt",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "mouseButtonType": "Right",
+          "keyboardKey": "",
+          "isDoubleClick": ""
+        },
+        "count": 3
+      },
+      "displayName": "Salvage cycle FRA /DIS",
+      "description": "Simulate mouse clicks with a press of a button.",
+      "groupName": "SC Salvage",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___11D8EB5BD0C14BBAAC770E895173722B",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "F5___67568647___F5___win-116#¤%&+?0#¤%&+?67568647#¤%&+?63"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Weapons_+",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___97FF730446BC4CE48A9B14D6C036EF5D",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+F5___67568647___Alt+F5___win-116#¤%&+?2#¤%&+?67568647#¤%&+?63"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Weapons_-",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___93A86600673A4E5EA42A7851390BEE48",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "F6___67568647___F6___win-117#¤%&+?0#¤%&+?67568647#¤%&+?64"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Engine_+",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___F524416AB5874DD58CE182DABD005851",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+F6___67568647___Alt+F6___win-117#¤%&+?2#¤%&+?67568647#¤%&+?64"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Engine_-",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___BBEA6579D2E74EC0A5C270F5B6744D78",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "F7___67568647___F7___win-118#¤%&+?0#¤%&+?67568647#¤%&+?65"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Shield_+",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___05836F99B30445A898CE5A19E338A098",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "AltOrOption+F7___67568647___Alt+F7___win-118#¤%&+?2#¤%&+?67568647#¤%&+?65"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Shield_-",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___ED06C2123A03478590BCFCC38DC4CD9E",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyO___67568647___O___win-79#¤%&+?0#¤%&+?67568647#¤%&+?24"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Shield_Toggle",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___8ED040E48FBE40619030A15C6556CE26",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyI___67568647___I___win-73#¤%&+?0#¤%&+?67568647#¤%&+?23"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Engine_Toggle",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    },
+    {
+      "$type": "Loupedeck.Service.ApplicationProfileCommand, LoupedeckService",
+      "isCommand": true,
+      "name": "$@Generic___@ProfileAction___695E3601B51644D392F5B6B881B9724C",
+      "templateActionName": "$@Generic___@KeyboardKey",
+      "actionParameters": {
+        "$type": "Loupedeck.ActionEditorActionParameters, PluginApi",
+        "parameters": {
+          "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+          "keyboardKey": "KeyP___67568647___P___win-80#¤%&+?0#¤%&+?67568647#¤%&+?25"
+        },
+        "count": 1
+      },
+      "displayName": "Ship_Weapon_Toggle",
+      "description": "Activate a keyboard shortcut with a single press or hold down for continuous use like a keyboard key",
+      "groupName": "SC Flight",
+      "superGroupName": "@macro",
+      "isProfileAction": true,
+      "isMultiState": false,
+      "isResetCommand": false,
+      "adjustmentName": null,
+      "states": null
+    }
+  ]
+}

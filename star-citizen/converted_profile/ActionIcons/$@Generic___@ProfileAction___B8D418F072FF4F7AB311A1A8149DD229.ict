@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "iVBORw0KGgoAAAANSUhEUgAAADIAAABQCAYAAABbAybgAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAMqSURBVGiB7Ze/SyNNHIefTbIJyAaCKVwbUYitaEQLQYQ0iohYiVH8ByxFsRKuNIWdpEqVUiRYCMFGY6Gg2EoaRbAIihuNsv5K4s4VcsLd673ve3GXmzvmgW12ZuczDzM7X0YDBH8Bvt89AbdQIrKhRGRDiciGEpENJSIbSkQ2lIhsKBHZUCKy4bmI3+8nlUphGIbXUQivHp/PJ9bX10W5XBZnZ2dC13XPsjwVKRQK4vb2ViQSCVEsFkWlUvFSxjuRpaUl0dbWJgARCoXE7u6uCAaDnmRp32z+dP6aUyvgxaA+n4/u7m76+/tpbm7m6uqKo6MjTk5OcBzHi0hc31qxWIzJycmftqdSKV5fX7+fhKYhxOem4aqIaZosLi4yPDyMYRgIIbi4uKBQKPDy8gJAvV5nbW2Nx8dHANLpNCMjI3R1dWHbdsPZropks1k6OzuZnp7m5uYGXdcZHR1leXmZfD7P5eUlAJZlkclkcBwHXdfZ29sjHA4zODhIpVJpKNu1n723t5f29naGhoY4Pz/Htm3K5TLZbJZkMsnExMR732g0SjQaBaBWqzE7O0trayuZTKbhfD/w5ZMOAGxsbDAzM/O+EpZl0dLSwvb2NqVSib6+PgzDoFQqcXp6SqlUwrZtAoEA+/v7WJbF+Pg4tVqtoXzXViQSiWBZ1tugvrdhe3p63tuz2SymaVIsFnl6ekLTNAAWFhZoampiYGCAh4eHhvNdEdE0Db/f/599fjytAFZWVujo6OD5+flTc5CiIH4k+Kt4UhBrtRr5fJ50Ou3F8B/iisiPxcxxHJLJ5L9+862uuIVrW6tarRIKhX7abpom19fXwNuK3d3duRUNuCiyubnJ1NTUh22BQIC5uTm2trYAODg4oF6vuxX9jiv3gWAwKI6Pj8XY2Nh373VdF/Pz8yKXy4l4PP5n3EcikQi5XA7btjk8PCQcDpNIJMjlcqyurjZc7P4PnlysYrEY8Xic+/t7dnZ2qFarbkf8A3VDlA0lIhtKRDaUiGwoEdlQIrKhRGRDiciGEpENJSIbSkQ2lIhsKBHZUCKyoURkQ4nIhhKRDSUiG0pENr4CGXvNmIPuFIEAAAAASUVORK5CYII=",
+            "imageFileName": "$@Generic___@ProfileAction___B8D418F072FF4F7AB311A1A8149DD229.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Move Spd",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}

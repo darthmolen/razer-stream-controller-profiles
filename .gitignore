@@ -1,0 +1,15 @@
+# Local upstream reference (makerlu's starcitizen-loupedecker clone) — not part of this repo
+research/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build / OS cruft
+build/
+dist/
+*.tmp
+.DS_Store
+Thumbs.db

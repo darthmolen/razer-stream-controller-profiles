@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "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",
+            "imageFileName": "$@Generic___@ProfileAction___592E76DEA8F343DE90BD668EAE310A82.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Melee",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}
