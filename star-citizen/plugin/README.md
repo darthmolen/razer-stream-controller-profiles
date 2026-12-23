@@ -6,24 +6,35 @@ Industries or Cloud Imperium Games.
 
 ## What it does
 
-It adds twelve actions, **Star Citizen > Ship Button 1** to **12**, one per touch button position
-counted from the top left. Together they form a page that follows the ship's master mode: SCM or NAV. Buttons show live state, such as gear up, down or moving.
-A press sends one game action. The plugin never sends an action by itself.
+Its buttons follow what you are doing: on foot, SCM, NAV, mining or salvage. A press sends one game
+action or key, or opens a page. The plugin never sends anything by itself.
+
+| Actions in the group Star Citizen | Where they go |
+|---|---|
+| Ship Button 1 to 12 | the touch buttons, from the top left |
+| Dial Click and Dial Turn 1 to 6 | the dials: left side top to bottom, then right side |
+| Page 1 to 7 | the round buttons 1 to 7: home, the mode's main page, then its extra pages |
+
+The dials click to SCM, NAV, Scan, Mining, Salvage and Ship Systems. Turning Scan, Mining or Salvage
+changes the scan focus, laser power or beam spacing, but only while that mode is active.
 
 | Note on a button | Meaning |
 |---|---|
 | OFFLINE | The game is closed, or Game Telemetry is off |
 | NO SHIP | Connected, but you aren't at a ship's controls |
 | N/A | This ship doesn't have that part |
-| BLOCKED | The game refused the action, or Game Telemetry Actions is off |
+| BLOCKED | The game refused the action, Game Telemetry Actions is off, or a key was needed and the game wasn't in front |
+| NO KEY | No key is set yet in `src/GameKeys.cs` |
 
 ## Set up
 
 1. In the game, open Options > Comms, FOIP, VR & Head Tracking. Turn on Game Telemetry and Game
    Telemetry Actions, and set Local Services Access to Local Only.
-2. In the Loupedeck software, put **Ship Button 1** to **12** on one touch page, in order.
-   [../shipdeck-profile/ProfileInfo.json](../shipdeck-profile/ProfileInfo.json) is a profile with
-   that page filled in.
+2. In the Loupedeck software, place the actions as in the table above.
+   [../shipdeck-profile/ProfileInfo.json](../shipdeck-profile/ProfileInfo.json) is a profile with all
+   of them in place.
+3. Check that the keys in [src/GameKeys.cs](src/GameKeys.cs) match your keyboard bindings in the game.
+   They are used where the game's API has no action, such as reload.
 
 ## Data
 
@@ -34,7 +45,8 @@ problems in this repository's issues.
 
 ## Limits
 
-- Only the SCM and NAV pages exist. MINING and SALVAGE change the seat mode but have no page yet.
+- Pages 3 to 7 are empty, except SCM's page 3. Holding QUANTUM will press the jump key once one is set.
+- Mining laser power is sent as mouse wheel turns. This is untested in the game.
 - The game offers no "missiles" action, so MISSILES steps the seat mode forward once. This is untested
   in the game.
 - In NAV, the game reports the mode as never "spooled", so the plugin ignores that value.

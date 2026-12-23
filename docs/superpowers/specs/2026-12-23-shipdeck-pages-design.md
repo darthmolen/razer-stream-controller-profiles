@@ -15,7 +15,7 @@ today. The dials can hold those instead.
 - Any page can be opened by hand, and stays open until the game changes mode.
 - Everything lives in this repository.
 
-Not goals: repeating controls the owner's two sticks already cover (decoys, noise, targeting).
+Not goals: decoys and noise, which are easy to reach on the left stick.
 Eject and Self Destruct stay off the deck. The plugin never sends an action by itself.
 
 ## Controls

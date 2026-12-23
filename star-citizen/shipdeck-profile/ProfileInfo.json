@@ -131,44 +131,44 @@
                         "controls": [
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___1",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___1",
                                 "fnRotateAction": null
                             },
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___2",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___2",
                                 "fnRotateAction": null
                             },
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___3",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___3",
                                 "fnRotateAction": null
                             },
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___4",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___4",
                                 "fnRotateAction": null
                             },
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___5",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___5",
                                 "fnRotateAction": null
                             },
                             {
                                 "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
-                                "pressAction": null,
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.DialClick___6",
                                 "fnPressAction": null,
-                                "rotateAction": null,
+                                "rotateAction": "$ScTelemetryDeck___ScTelemetryDeck.DialTurn___6",
                                 "fnRotateAction": null
                             }
                         ],
@@ -225,37 +225,37 @@
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___1",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___2",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___3",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___4",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___5",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___6",
                     "fnPressAction": null
                 },
                 {
                     "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
-                    "pressAction": null,
+                    "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.PageButton___7",
                     "fnPressAction": null
                 }
             ],

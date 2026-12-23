@@ -14,6 +14,7 @@ public sealed class Game : GameTelemetryService.GameTelemetryServiceBase
     private ActorOperatorMode seat = ActorOperatorMode.Combat;
     private Deploy gear = Deploy.Deployed;
     private bool coupled = true;
+    private bool onFoot;
 
     /// <summary>The only passphrase accepted; null accepts any.</summary>
     public string? Passphrase { get; init; }
@@ -21,6 +22,15 @@ public sealed class Game : GameTelemetryService.GameTelemetryServiceBase
     public TimeSpan GearTime { get; init; } = TimeSpan.FromSeconds(6);
 
     public ConcurrentQueue<string> Received { get; } = new();
+
+    /// <summary>Stands up from the pilot seat, or sits down again.</summary>
+    public void SetOnFoot(bool value)
+    {
+        lock (this.gate)
+        {
+            this.onFoot = value;
+        }
+    }
 
     /// <summary>Changes the master mode as a stick button would, without the deck.</summary>
     public void SetMode(VehicleMasterMode next)
@@ -69,6 +79,8 @@ public sealed class Game : GameTelemetryService.GameTelemetryServiceBase
                 case "v_set_guns_mode": this.seat = ActorOperatorMode.Combat; break;
                 case "v_operator_mode_cycle_forward": this.seat = ActorOperatorMode.Missile; break;
                 case "v_set_scan_mode": this.seat = ActorOperatorMode.Scanning; break;
+                case "v_set_mining_mode": this.seat = ActorOperatorMode.Mining; break;
+                case "v_set_salvage_mode": this.seat = ActorOperatorMode.Salvage; break;
                 case "v_set_quantum_mode": this.seat = ActorOperatorMode.QuantumNavigation; break;
                 case "v_ifcs_vector_decoupling_toggle": this.coupled = !this.coupled; break;
                 case "v_toggle_landing_system": _ = this.MoveGearAsync(); break;
@@ -109,9 +121,16 @@ public sealed class Game : GameTelemetryService.GameTelemetryServiceBase
             var scm = this.mode == VehicleMasterMode.Scm;
             return new TelemetryStreamResponse
             {
-                Actor = new() { State = new() { OperatorMode = this.seat } },
+                Actor = new()
+                {
+                    State = new()
+                    {
+                        OperatorMode = this.seat,
+                        Locomotion = this.onFoot ? ActorLocomotionState.OnFoot : ActorLocomotionState.Seated,
+                    },
+                },
                 Weapons = new() { Settings = new() { GimbalsLocked = true } },
-                Vehicle = new()
+                Vehicle = this.onFoot ? null : new()
                 {
                     State = new()
                     {
@@ -125,7 +144,6 @@ public sealed class Game : GameTelemetryService.GameTelemetryServiceBase
                             Settings = new()
                             {
                                 IfcsCoupled = new() { Enabled = true, Active = this.coupled },
-                                IfcsGSafe = new() { Enabled = true, Active = true },
                             },
                         },
                     },

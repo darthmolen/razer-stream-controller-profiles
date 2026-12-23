@@ -11,17 +11,27 @@ public sealed record ShipState
 
     public Link Link { get; init; } = Link.Offline;
     public bool InShip { get; init; }
+
+    /// <summary>Walking or floating, not in a seat.</summary>
+    public bool OnFoot { get; init; }
     public VehicleMasterMode Mode { get; init; }
     public ActorOperatorMode Seat { get; init; }
     public VehicleComponentDeploymentState Gear { get; init; }
     public VehicleComponentDeploymentState Vtol { get; init; }
-    public VehicleComponentDeploymentState Wings { get; init; }
     public bool? Coupled { get; init; }
-    public bool? GSafe { get; init; }
     public bool? GimbalsLocked { get; init; }
 
-    /// <summary>Shield level in steps of 10 percent; null when the shields are off or absent.</summary>
-    public int? ShieldPercent { get; init; }
+    public bool? Staggered { get; init; }
+    public bool? Limiter { get; init; }
+    public bool? Proximity { get; init; }
+    public bool? Lights { get; init; }
+    public bool? Power { get; init; }
+    public bool? Thrusters { get; init; }
+    public bool? Weapons { get; init; }
+    public bool? ShieldPower { get; init; }
+    public bool? DoorsOpen { get; init; }
+    public bool? DoorsLocked { get; init; }
+
     public bool ShieldsOff { get; init; }
 
     public static ShipState From(TelemetryStreamResponse frame)
@@ -29,7 +39,8 @@ public sealed record ShipState
         var ship = frame.Vehicle?.State;
         var settings = ship?.Flight?.Settings;
         var flight = ship?.Flight?.State;
-        var shieldsOn = ship?.Power?.ShieldGenerators ?? false;
+        var power = ship?.Power;
+        var doors = ship?.Doors;
         return new ShipState
         {
             Link = Link.Connected,
@@ -38,12 +49,22 @@ public sealed record ShipState
             Seat = frame.Actor?.State?.OperatorMode ?? ActorOperatorMode.Unspecified,
             Gear = flight?.Gear ?? VehicleComponentDeploymentState.Unspecified,
             Vtol = flight?.Vtol ?? VehicleComponentDeploymentState.Unspecified,
-            Wings = flight?.Transformation ?? VehicleComponentDeploymentState.Unspecified,
             Coupled = Setting(settings?.IfcsCoupled),
-            GSafe = Setting(settings?.IfcsGSafe),
             GimbalsLocked = frame.Weapons?.Settings?.GimbalsLocked,
-            ShieldPercent = shieldsOn && ship?.Shields is { } s ? (int)MathF.Round(s.Level * 10) * 10 : null,
-            ShieldsOff = ship?.Shields is not null && !shieldsOn,
+            ShieldsOff = ship?.Shields is not null && power?.ShieldGenerators != true,
+            OnFoot = frame.Actor?.State?.Locomotion is ActorLocomotionState.OnFoot or ActorLocomotionState.Eva,
+            Staggered = frame.Weapons?.Settings?.StaggeredFire,
+            Limiter = Setting(settings?.IfcsSpeedLimiter),
+            Proximity = Setting(settings?.IfcsProximityAssist),
+            Lights = ship?.LightsEnabled,
+            Power = power?.Powerplants,
+            Thrusters = power?.Engines,
+            Weapons = power?.Weapons,
+            ShieldPower = ship?.Shields is null ? null : power?.ShieldGenerators,
+            DoorsOpen = doors is null or { OpenState: VehicleDoorState.Types.DoorOpenState.Unspecified }
+                ? null : doors.OpenState == VehicleDoorState.Types.DoorOpenState.Opened,
+            DoorsLocked = doors is null or { LockState: VehicleDoorState.Types.DoorLockState.Unspecified }
+                ? null : doors.LockState == VehicleDoorState.Types.DoorLockState.Locked,
         };
     }
 

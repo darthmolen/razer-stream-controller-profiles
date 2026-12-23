@@ -15,53 +15,156 @@ public sealed class DeckTests(ITestOutputHelper output)
 {
     private static readonly HashSet<string> RealActions = File.ReadAllLines(Path.Combine(Root(), "tests", "live-actions.txt")).ToHashSet();
 
+    private static readonly ShipState OnFoot = new() { Link = Link.Connected, OnFoot = true };
+
     private static ShipState Ship(VehicleMasterMode mode = VehicleMasterMode.Scm) => new() { Link = Link.Connected, InShip = true, Mode = mode };
 
     [Fact]
-    public void Every_page_has_twelve_distinct_buttons_whose_actions_the_game_accepts()
+    public void Pages_fit_the_device_and_send_only_actions_the_game_accepts()
     {
         foreach (var page in Enum.GetValues<Page>())
         {
-            var buttons = Pages.For(page);
-            Assert.Equal(12, buttons.Select(b => b.Id).Distinct().Count());
-            foreach (var seat in Enum.GetValues<ActorOperatorMode>())
-            {
-                Assert.All(buttons, b => Assert.Contains(b.Action(Ship() with { Seat = seat })!, RealActions));
-            }
+            var number = page == Page.Home ? Deck.Home : Deck.Main;
+            var buttons = Pages.For(page, number).OfType<DeckButton>().ToList();
+            Assert.InRange(Pages.For(page, number).Count, 1, 12);
+            Assert.Equal(buttons.Count, buttons.Select(b => b.Id).Distinct().Count());
         }
+
+        foreach (var seat in Enum.GetValues<ActorOperatorMode>())
+        {
+            Assert.All(Pages.Every, b => Assert.True(b.Action is null || RealActions.Contains(b.Action(Ship() with { Seat = seat })!), b.Id));
+        }
+
+        Assert.All(Pages.Every, b => Assert.True(b.Action is not null || b.Opens is not null || b.Key is not null || b.Look(Ship()).Note == "NO KEY", b.Id));
+        Assert.All(Pages.Dials.SelectMany(d => new[] { d.Up, d.Down }).OfType<string>(), a => Assert.Contains(a, RealActions));
+        Assert.Equal(6, Pages.Dials.Count);
     }
 
     [Fact]
-    public void A_button_position_shows_whatever_the_open_page_has_there()
+    public void The_page_follows_the_game_but_a_page_opened_by_hand_stays()
     {
-        var deck = new Deck(_ => Task.FromResult(TriggerGameActionStatus.Ok), () => { }, _ => { });
-        deck.Update(Ship());
-        Assert.Equal("coupled", deck.IdAt("9"));
-        deck.Update(Ship(VehicleMasterMode.Navigation));
-        Assert.Equal("landing", deck.IdAt("9"));
-        Assert.Equal("9", deck.PositionOf("landing"));
-        Assert.Null(deck.PositionOf("coupled"));
-        Assert.All(new[] { "0", "13", "", null }, p => Assert.Null(deck.IdAt(p)));
+        var rig = new Rig();
+        Assert.Equal(Page.Home, rig.Deck.Page);
+        rig.Deck.Update(OnFoot);
+        Assert.Equal(Page.OnFoot, rig.Deck.Page);
+        rig.Deck.Update(Ship());
+        Assert.Equal(Page.Scm, rig.Deck.Page);
+
+        rig.Tap(Dial("systems"));
+        Assert.Equal(Page.Systems, rig.Deck.Page);
+        rig.Deck.Update(Ship() with { Gear = VehicleComponentDeploymentState.Deployed });
+        Assert.Equal(Page.Systems, rig.Deck.Page);
+        rig.Tap(Dial("systems"));
+        Assert.Equal(Page.Scm, rig.Deck.Page);
+
+        rig.Deck.OpenNumber(3);
+        rig.Deck.Update(Ship() with { Seat = ActorOperatorMode.Scanning });
+        Assert.Equal(3, rig.Deck.Number);
+        rig.Deck.Update(Ship() with { Seat = ActorOperatorMode.Mining });
+        Assert.Equal((Page.Mining, Deck.Main), (rig.Deck.Page, rig.Deck.Number));
+        rig.Deck.Update(Ship(VehicleMasterMode.Navigation) with { Seat = ActorOperatorMode.QuantumNavigation });
+        Assert.Equal(Page.Nav, rig.Deck.Page);
+
+        rig.Deck.OpenNumber(Deck.Home);
+        Assert.Equal(["go-foot", "go-flight", "go-salvage"], Enumerable.Range(1, 12).Select(rig.Deck.ButtonAt).OfType<DeckButton>().Select(b => b.Id));
+        rig.Tap(Button(Page.Home, "go-flight"));
+        Assert.Equal(Page.Nav, rig.Deck.Page);
+        Assert.Empty(rig.Sent);
     }
 
     [Fact]
-    public void Nothing_is_sent_offline_on_foot_or_for_a_part_the_ship_lacks()
+    public void Nothing_is_sent_offline_without_a_ship_or_for_a_part_the_ship_lacks()
     {
-        var wings = Pages.For(Page.Scm).Single(b => b.Id == "wings");
-        Assert.Null(Pages.Press(wings, Ship()));
-        var closed = Ship() with { Wings = VehicleComponentDeploymentState.Retracted };
-        Assert.Equal("v_transform_cycle", Pages.Press(wings, closed));
-        Assert.Null(Pages.Press(wings, closed with { InShip = false }));
-        Assert.Null(Pages.Press(wings, closed with { Link = Link.Offline }));
+        var rig = new Rig();
+        var gear = Button(Page.Scm, "gear");
+        foreach (var state in new[] { ShipState.Offline, OnFoot, Ship() })
+        {
+            rig.Deck.Update(state);
+            rig.Tap(gear);
+        }
+
+        Assert.Empty(rig.Sent);
+        rig.Deck.Update(Ship() with { Gear = VehicleComponentDeploymentState.Deployed });
+        rig.Tap(gear);
+        Assert.Equal(["v_toggle_landing_system"], rig.Sent);
     }
 
     [Fact]
-    public void The_nav_button_warns_that_shields_are_off()
+    public void A_key_goes_down_and_up_with_the_finger_even_if_the_page_changes()
     {
-        var nav = Pages.For(Page.Nav).Single(b => b.Id == "nav");
-        var look = Pages.Draw(nav, Ship(VehicleMasterMode.Navigation) with { ShieldsOff = true });
+        var rig = new Rig();
+        rig.Deck.Update(OnFoot);
+        rig.Deck.Down("1", rig.Deck.ButtonAt(1));
+        rig.Deck.Down("1", rig.Deck.ButtonAt(1));
+        Assert.Equal(["down R"], rig.Keys.Log);
+        rig.Deck.Update(Ship());
+        rig.Deck.Up("1");
+        rig.Deck.Up("1");
+        Assert.Equal(["down R", "up R"], rig.Keys.Log);
+
+        rig.Deck.Down("2", Button(Page.OnFoot, "primary"));
+        rig.Deck.ReleaseAll();
+        Assert.Equal(["down R", "up R", "down 1", "up 1"], rig.Keys.Log);
+        Assert.Empty(rig.Sent);
+    }
+
+    [Fact]
+    public async Task Holding_quantum_presses_the_jump_key_and_a_tap_sends_the_action()
+    {
+        var rig = new Rig();
+        rig.Deck.Update(Ship(VehicleMasterMode.Navigation));
+        var quantum = Button(Page.Nav, "quantum") with { HoldKey = new GameKey("J", 0x24) };
+        rig.Tap(quantum);
+        Assert.Equal(["v_set_quantum_mode"], rig.Sent);
+        rig.Deck.Down("1", quantum);
+        await Until(() => rig.Keys.Log.Count == 1);
+        rig.Deck.Up("1");
+        Assert.Equal(["down J", "up J"], rig.Keys.Log);
+        Assert.Single(rig.Sent);
+    }
+
+    [Fact]
+    public async Task Dumping_cargo_needs_a_hold()
+    {
+        var rig = new Rig();
+        rig.Deck.Update(Ship() with { Seat = ActorOperatorMode.Mining });
+        var dump = Button(Page.Mining, "jettison");
+        rig.Tap(dump);
+        await Task.Delay(200);
+        Assert.Empty(rig.Sent);
+        rig.Deck.Down("1", dump);
+        await Until(() => rig.Sent.Count == 1);
+        rig.Deck.Up("1");
+        Assert.Equal(["v_jettison_volatile_cargo"], rig.Sent);
+    }
+
+    [Fact]
+    public async Task Dials_turn_only_in_their_own_mode_and_a_fast_spin_is_capped()
+    {
+        var rig = new Rig();
+        rig.Deck.Update(Ship());
+        rig.Deck.Turn(Dials("mining"), 2);
+        rig.Deck.Turn(Dials("salvage"), 2);
+        Assert.Empty(rig.Keys.Log);
+        rig.Deck.Update(Ship() with { Seat = ActorOperatorMode.Mining });
+        rig.Deck.Turn(Dials("mining"), -40);
+        Assert.Equal(["wheel -5"], rig.Keys.Log);
+        rig.Deck.Update(Ship() with { Seat = ActorOperatorMode.Salvage });
+        rig.Deck.Turn(Dials("salvage"), 2);
+        await Until(() => rig.Sent.Count == 2);
+        rig.Deck.Turn(Dials("salvage"), -1);
+        await Until(() => rig.Sent.Count == 3);
+        Assert.Equal(["v_salvage_increase_beam_spacing", "v_salvage_increase_beam_spacing", "v_salvage_decrease_beam_spacing"], rig.Sent);
+    }
+
+    [Fact]
+    public void The_nav_dial_warns_that_shields_are_off()
+    {
+        var rig = new Rig();
+        rig.Deck.Update(Ship(VehicleMasterMode.Navigation) with { ShieldsOff = true });
+        var look = rig.Deck.LookOf(Dial("nav"));
         Assert.True(look.Lit);
-        Assert.Equal("NO SHIELDS", look.Note);
+        Assert.Equal("NO SHIELDS", look.Caption);
     }
 
     [Fact]
@@ -72,36 +175,43 @@ public sealed class DeckTests(ITestOutputHelper output)
         await using var app = Game.Host(game, port);
         await app.StartAsync();
         Deck deck = null!;
-        var pageChanges = 0;
         await using var client = new TelemetryClient(() => "right", s => deck.Update(s), output.WriteLine, port);
-        deck = new Deck(client.TriggerAsync, () => pageChanges++, _ => { });
+        deck = new Deck(client.TriggerAsync, new FakeKeys(), () => { });
         client.Start();
-        await Until(() => deck.LookOf("scm")!.Lit);
-
+        await Until(() => deck.Page == Page.Scm && deck.LookOf(Dial("scm")).Lit);
+        game.SetOnFoot(true);
+        await Until(() => deck.Page == Page.OnFoot);
+        game.SetOnFoot(false);
+        await Until(() => deck.Page == Page.Scm);
         game.SetMode(VehicleMasterMode.Navigation);
-        await Until(() => deck.Page == Page.Nav && deck.LookOf("nav")!.Lit);
-        Assert.Equal(1, pageChanges);
+        await Until(() => deck.Page == Page.Nav);
         Assert.Empty(game.Received);
 
-        await deck.PressAsync("gear");
-        await Until(() => deck.LookOf("gear")!.Note == "MOVING");
-        await Until(() => deck.LookOf("gear")!.Note == "UP");
-        await deck.PressAsync("scm");
+        var gear = Button(Page.Nav, "gear");
+        Tap(deck, gear);
+        await Until(() => deck.LookOf(gear).Caption == "MOVING");
+        await Until(() => deck.LookOf(gear).Caption == "GEAR UP");
+        Tap(deck, Dial("salvage"));
+        await Until(() => deck.Page == Page.Salvage);
+        Tap(deck, Dial("scm"));
         await Until(() => deck.Page == Page.Scm);
-        await deck.PressAsync("missiles");
-        await Until(() => deck.LookOf("missiles")!.Lit);
-        Assert.Equal(["v_toggle_landing_system", "v_master_mode_set_scm", "v_operator_mode_cycle_forward"], game.Received);
+        Assert.Equal(["v_toggle_landing_system", "v_set_salvage_mode", "v_master_mode_set_scm"], game.Received);
     }
 
     [Fact]
-    public async Task A_refused_action_shows_blocked_for_a_moment()
+    public async Task A_refused_action_or_key_shows_blocked_for_a_moment()
     {
-        var deck = new Deck(_ => Task.FromResult(TriggerGameActionStatus.Filtered), () => { }, _ => { });
+        var keys = new FakeKeys { Works = false };
+        var deck = new Deck(_ => Task.FromResult(TriggerGameActionStatus.Filtered), keys, () => { });
         deck.Update(Ship());
-        var press = deck.PressAsync("ping");
-        Assert.Equal("BLOCKED", deck.LookOf("ping")!.Note);
-        await press;
-        Assert.Equal("", deck.LookOf("ping")!.Note);
+        foreach (var button in new[] { Button(Page.Scm, "ping"), Button(Page.OnFoot, "reload") })
+        {
+            Tap(deck, button);
+            Assert.Equal("BLOCKED", deck.LookOf(button).Caption);
+            await Until(() => deck.LookOf(button).Caption == button.Look(Ship()).Label);
+        }
+
+        Assert.Empty(keys.Log);
     }
 
     [Fact]
@@ -153,32 +263,86 @@ public sealed class DeckTests(ITestOutputHelper output)
     {
         var scm = Ship() with
         {
-            Seat = ActorOperatorMode.Combat, ShieldPercent = 80, Coupled = true, GSafe = false, GimbalsLocked = true,
-            Wings = VehicleComponentDeploymentState.Deploying,
+            Seat = ActorOperatorMode.Combat, Coupled = true, GimbalsLocked = true, Staggered = false, Lights = true, ShieldPower = true,
+            Limiter = false, Gear = VehicleComponentDeploymentState.Deployed, Vtol = VehicleComponentDeploymentState.Retracted,
         };
-        var nav = Ship(VehicleMasterMode.Navigation) with
+        var views = Enum.GetValues<Page>().Select(p => Pages.For(p, p == Page.Home ? Deck.Home : Deck.Main))
+            .Append(Pages.Dials.Select(d => (DeckButton?)d.Click).ToList()).ToList();
+        using var sheet = new BitmapBuilder(4 * 4 * 92, 2 * 3 * 92);
+        for (var v = 0; v < views.Count; v++)
         {
-            Seat = ActorOperatorMode.QuantumNavigation, ShieldsOff = true, Gear = VehicleComponentDeploymentState.Deployed,
-        };
-        var row = 0;
-        using var sheet = new BitmapBuilder(3 * 4 * 88, 3 * 88);
-        foreach (var (page, state) in new[] { (Page.Scm, scm), (Page.Nav, nav), (Page.Scm, ShipState.Offline) })
-        {
-            var i = 0;
-            foreach (var b in Pages.For(page))
+            for (var i = 0; i < 12; i++)
             {
-                using var image = DeckImage.Draw(Pages.Draw(b, state), PluginImageSize.Width90);
-                sheet.DrawImage(image, ((row * 4) + (i % 4)) * 88, i / 4 * 88);
-                i++;
+                var look = views[v].ElementAtOrDefault(i) is { } b ? Pages.Draw(b, scm) : null;
+                using var image = DeckImage.Draw(look, PluginImageSize.Width90);
+                sheet.DrawImage(image, ((v % 4 * 4) + (i % 4)) * 92, ((v / 4 * 3) + (i / 4)) * 92);
             }
-
-            row++;
         }
 
         var file = Path.Combine(Root(), "out", "buttons.png");
         Directory.CreateDirectory(Path.GetDirectoryName(file)!);
         File.WriteAllBytes(file, sheet.ToArray());
         Assert.True(new FileInfo(file).Length > 20_000);
+    }
+
+    private static DeckButton Button(Page page, string id) =>
+        Pages.For(page, page == Page.Home ? Deck.Home : Deck.Main).OfType<DeckButton>().Single(b => b.Id == id);
+
+    private static Dial Dials(string id) => Pages.Dials.Single(d => d.Click.Id == id);
+
+    private static DeckButton Dial(string id) => Dials(id).Click;
+
+    private static void Tap(Deck deck, DeckButton button)
+    {
+        deck.Down("test", button);
+        deck.Up("test");
+    }
+
+    private sealed class FakeKeys : IGameKeys
+    {
+        public bool Works { get; init; } = true;
+
+        public List<string> Log { get; } = [];
+
+        public bool Down(GameKey key) => this.Add($"down {key.Name}");
+
+        public void Up(GameKey key) => this.Add($"up {key.Name}");
+
+        public bool Wheel(int clicks) => this.Add($"wheel {clicks}");
+
+        private bool Add(string entry)
+        {
+            if (this.Works)
+            {
+                this.Log.Add(entry);
+            }
+
+            return this.Works;
+        }
+    }
+
+    private sealed class Rig
+    {
+        public Rig() => this.Deck = new(
+            a =>
+            {
+                lock (this.Sent)
+                {
+                    this.Sent.Add(a);
+                }
+
+                return Task.FromResult(TriggerGameActionStatus.Ok);
+            },
+            this.Keys,
+            () => { }) { HoldTime = TimeSpan.FromMilliseconds(100) };
+
+        public Deck Deck { get; }
+
+        public FakeKeys Keys { get; } = new();
+
+        public List<string> Sent { get; } = [];
+
+        public void Tap(DeckButton button) => DeckTests.Tap(this.Deck, button);
     }
 
     private static async Task Until(Func<bool> done)
