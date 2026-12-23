@@ -26,6 +26,9 @@ public sealed record DeckButton(string Id, Func<ShipState, Look> Look)
     /// <summary>A key that goes down once the button is held; a short press sends the action instead.</summary>
     public GameKey? HoldKey { get; init; }
 
+    /// <summary>The only seat mode in which <see cref="HoldKey"/> is pressed.</summary>
+    public ActorOperatorMode HoldSeat { get; init; }
+
     /// <summary>The page a press opens. Nothing is sent to the game.</summary>
     public Func<ShipState, Page>? Opens { get; init; }
 
@@ -91,7 +94,7 @@ public static class Pages
         [
             Seat("quantum", "QUANTUM", "lorc_rocket-flight", Cyan, ActorOperatorMode.QuantumNavigation, "v_set_quantum_mode") with
             {
-                HoldKey = GameKeys.Jump,
+                HoldKey = GameKeys.Jump, HoldSeat = ActorOperatorMode.QuantumNavigation,
             },
             Send("starmap", "STAR MAP", "lorc_compass", Cyan, "v_starmap"), Ping(Cyan), Docking(Cyan),
             Gear(Cyan), Landing(Cyan), Vtol(Cyan), Lights(Cyan),

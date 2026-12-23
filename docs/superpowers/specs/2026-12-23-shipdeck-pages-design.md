@@ -63,6 +63,6 @@ by a warning when there is one: NO SHIELDS, GEAR MOVING, BLOCKED, OFFLINE.
 - What a plugin can draw beside the dials.
 - Whether a touch button reports press and release, which tap/hold needs.
 - Which signal the game sends on foot; the fields exist but have not been seen live.
-- Mining power and quantum jump have no API action. Both need a key or the mouse wheel. The jump
-  (`v_toggle_jump_request`) and mining power (`v_mining_throttle`) are bound to a stick. Their keyboard
-  bindings are unknown, so the owner may need to bind spare keys.
+- Mining power and quantum jump have no API action. The jump is "Engage Quantum Drive (Hold)", the
+  left mouse button, so the deck holds that, only in quantum mode. Mining power uses the mouse wheel,
+  untested.

@@ -45,7 +45,8 @@ problems in this repository's issues.
 
 ## Limits
 
-- Pages 3 to 7 are empty, except SCM's page 3. Holding QUANTUM will press the jump key once one is set.
+- Pages 3 to 7 are empty, except SCM's page 3.
+- Holding QUANTUM in quantum mode holds the left mouse button, the game's default for the jump.
 - Mining laser power is sent as mouse wheel turns. This is untested in the game.
 - The game offers no "missiles" action, so MISSILES steps the seat mode forward once. This is untested
   in the game.

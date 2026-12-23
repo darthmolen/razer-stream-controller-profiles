@@ -239,7 +239,7 @@ public sealed class Deck(Func<string, Task<TriggerGameActionStatus>> trigger, IG
         {
             _ = this.SendAsync(press.Button);
         }
-        else if (press.Button.HoldKey is { } key)
+        else if (press.Button.HoldKey is { } key && this.state.Seat == press.Button.HoldSeat)
         {
             this.PressKey(press, key);
             _ = this.AfterAsync(press, LongestHold, () => this.Up(control));

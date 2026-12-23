@@ -112,15 +112,23 @@ public sealed class DeckTests(ITestOutputHelper output)
     public async Task Holding_quantum_presses_the_jump_key_and_a_tap_sends_the_action()
     {
         var rig = new Rig();
-        rig.Deck.Update(Ship(VehicleMasterMode.Navigation));
-        var quantum = Button(Page.Nav, "quantum") with { HoldKey = new GameKey("J", 0x24) };
+        rig.Deck.Update(Ship(VehicleMasterMode.Navigation) with { Seat = ActorOperatorMode.Combat });
+        var quantum = Button(Page.Nav, "quantum");
         rig.Tap(quantum);
         Assert.Equal(["v_set_quantum_mode"], rig.Sent);
+
+        // The jump is the left mouse button, which would fire the guns in any other seat mode.
+        rig.Deck.Down("1", quantum);
+        await Task.Delay(300);
+        rig.Deck.Up("1");
+        Assert.Empty(rig.Keys.Log);
+        rig.Sent.Clear();
+        rig.Deck.Update(Ship(VehicleMasterMode.Navigation) with { Seat = ActorOperatorMode.QuantumNavigation });
         rig.Deck.Down("1", quantum);
         await Until(() => rig.Keys.Log.Count == 1);
         rig.Deck.Up("1");
-        Assert.Equal(["down J", "up J"], rig.Keys.Log);
-        Assert.Single(rig.Sent);
+        Assert.Equal(["down left mouse", "up left mouse"], rig.Keys.Log);
+        Assert.Empty(rig.Sent);
     }
 
     [Fact]
