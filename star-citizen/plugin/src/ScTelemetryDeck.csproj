@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ScTelemetryDeckPlugin</AssemblyName>
+    <RootNamespace>ScTelemetryDeck</RootNamespace>
+    <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
+    <LogiDir Condition="'$(LogiDir)' == ''">C:\Program Files\Logi\LogiPluginService\</LogiDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tests" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- The installed API, so the plugin never needs a newer service than the one on this PC. -->
+    <Reference Include="PluginApi" HintPath="$(LogiDir)PluginApi.dll" Private="false" />
+    <PackageReference Include="Google.Protobuf" Version="3.*" />
+    <PackageReference Include="Grpc.Net.Client" Version="2.*" />
+    <PackageReference Include="Grpc.Tools" Version="2.*" PrivateAssets="all" />
+    <Protobuf Include="..\proto\**\*.proto" ProtoRoot="..\proto" GrpcServices="Both" />
+    <EmbeddedResource Include="..\..\icons\src\game-icons\*.svg" LogicalName="icons/%(Filename)" />
+  </ItemGroup>
+</Project>
