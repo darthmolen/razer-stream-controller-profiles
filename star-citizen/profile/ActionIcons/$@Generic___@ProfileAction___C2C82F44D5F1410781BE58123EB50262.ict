@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAALiSURBVHgB7dnNahNRFAfwk2+DYagJESGb6CJZBNSV4MrmDaovYPoGvoH4BJInaBbuXIi4cCVaQd3GlRiDBhWxQjHGkO8P/zdmRF100c69ZyD/H0zvZCjN9MyZc++cESEiIiIiIiIiIiLaaBEJgeFwWJxOp9X5fH5elESj0Tee5z2ORCJdsUA10Mvl8lSv16suFourom+OrTMYDO4XCoWBBEwt0CaLR6PRDexuibJYLNbDHdVBNo9x8Q9zudxLCVhcHPOzGEEOQxYLgvtxNpsdYFx9jsfjnljgNNAmi7vdbiiyGCYoWe8Q4H/KBOaJhFjgJNDI4i1k8C2M11OplLiG7/2KrH2LwHbXnw+w/wUT4EwcsR7oyWRyGfXvKeqgZhZfTCQSV3BH3cP+K2TtTwRZXHKR0Q/MD9yiVdS/pq3l01FwsWsY7qbT6V0E+4UosHpZkcnbGIq4Te8go55pBNlIJpMNlIs6dk/jHC6IAquBxj9XXH1JNKoS4L8hwB0z4q46KwqcL+98rVarhuHa+uN+qVRqBH1MQkQt0Mj2bQw31/s/bBwLE6tPhutJaA/brqmTosg/Fyzz6lhqPjnqd7PZ7CMJmNs1zgZjoB1Rq9E+TGJ7/j6Wg/VKpdI8yTEJKfVAY+LakXXvA0uwhxiaJzkmIaUe6HK5fCbIY2HFGu0IA/0flCAra3D10mGYPjV6IbflmNBLqWOdHkh9xt/6IBaEItDoP5jGU02Ob18CmAjRPm3l8/lPYkEoAm06e6L4/hJNrwG2Jp4ID8WSja/RWCK+b7fbzz3PsxZkIxQZrcHPYtsB/vN9YpHfA/b70powB6webHAu31xlsTPmpSy6Zt/XW00UmHMwb3rMOYzH48/9fv+cKLA+AZmXs/L7vWFRdHVxLtVMJqPymO5kpjfrZJSRHSzjLokC9KBfp1KphtY7SyIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIiIi+34BQ0WEXfM09L0AAAAASUVORK5CYII=",
+            "imageFileName": "$@Generic___@ProfileAction___C2C82F44D5F1410781BE58123EB50262.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Salvage Toggle Fire Right",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}

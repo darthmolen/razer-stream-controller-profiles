@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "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",
+            "imageFileName": "$@Generic___@ProfileAction___07EE88A5D42948B993B6E61C2C219783.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Beam RNG",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}

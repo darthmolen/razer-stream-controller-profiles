@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAWDSURBVHic7dlNaBNZAMDx/8wksTVpAwklVqrQ0iAeYirWg1REqAepohShqYIoeBE8SfEgiGxEUETwZHvw4kWLHipWKUI95CAKCiWhRYo2wdoS20TtR6omJpm3B3fDui779TAzhfeHB4EhzMuPl/nUAIHqf6dbPYHVngKUTAFKpgAlU4CSKUDJFKBkClAyBSiZApRMAUqmACVzWLnz9evXs2nTJlwuF/l8nmQySTqdxjRNK6f1nxNWjI6ODvHs2TORSqXE9PS0SCaT4smTJ+LEiRPC6XRaMqf/Oaq/0x07doiJiQnx+PFjsXv3buF0OsW2bdvE9evXRSqVEqdOnRK6rlsNY09Aj8cj7t+/L0ZHR4Wmad9tczqd4uzZs+LFixeipqbGahh7AoZCIZFIJMTevXt/AATEmjVrRFtbmzAMw2qYfzWqfhIxDAOHw8HY2BhCiB+2FwoF4vE4mqbhcDjQdZ1SqWTbE0vVAb9+/UqxWGTPnj0MDg5+h+hyuQgEApTLZZqbmwkEAni9XuLxOIlEwpaIVQecm5tjenqa3t5eRkZGWFxcrGxraWnh5s2bzMzMMDc3R7lcRghBU1MTmqYRj8dth2gAv1Rzh/l8ntnZWY4cOUI4HOb58+esrKwA364Lz5w5Q0NDA4VCgaWlJQBqa2tpamoil8sxPz//l399q6o6IMDMzAxv374lEomwsLBAPB4HIBAIsHXrVrLZLJs3bwbg/fv3aJpGbW0tGzZsYHl5mUwmYxtESwABpqamuHHjRgUPvgFu376do0ePsry8TE9PD0IIstlsBbGlpYUPHz6QyWSsmPYPWXYr93crqFgs0t/fz9q1a+nr6wNgcnIS0zSpr6+np6cH0zSZmJiwfCVaei/8T129epXPnz9z+vRpAF6/fk2xWMTtdhOJRAAsR7T905iBgQGi0SgNDQ0Eg0FcLhcAHo+H3t5etmzZgq5b9zNsDyiE4Pbt25w/fx6Px0Nra2sF0e12c+jQIcLhsGWItgcEME2TkZERLly4UEF0Op0A1NXVsX//ftra2ixBXBWAAOVymdHRUS5evIjP5yMYDKLrOpqm4fP56OrqsgTR1ieRP1cul3n06BEOh4PLly8D8PLlSzRNw+/3s2/fPoQQVb3tWzUrEMDpdNLY2Mj4+Dj37t0jFArR3t4OUFmJ3d3dhEIhNE2rypxsvQL/iODxeLh16xY7d+6kVCpVLl2am5uZn58nlUoBUFNTw4EDB/j06RPJZPKnX+LYFlDTNDo6Oujv7+fSpUsMDQ0Ri8VobW0lFouRTqcRQmCaJlNTU2QyGXK5HB8/fmRpaYmVlZWqXB/aEtDr9bJr1y6uXLlCOp3m5MmTxGIx7t69y8GDBykWi4yPj1MoFIBvzxAnJyctuUe23THQ7/fT19dHNBrl4cOHHD9+nFwuR3d3N4uLiwwODhIOh/H5fJXvOBwO3G531Y57f8x2gMFgkK6uLoaGhohGo7x79447d+5w+PBh1q1bx4MHDyiVSrS3t+NwfPsDGYbBxo0b8fv9VUe0FaBpmiwsLDAwMMC1a9f48uULQgiGh4fJZrNEIhHq6+uZnZ2ls7MTj8cDUDkWer1eSy6mLX8x8/twu90iEAgIwzC+e+Gk67o4duyYePXqlRgbGxNv3rwRT58+FZ2dnaKxsVF4vV5hGIbQdf0vX1T9zKH99sH21dXVce7cOfL5PMPDwyQSCcrlMvD3j8Z+dqsG0K7Z6hi4GlOAkilAyRSgZApQMgUomQKUTAFKpgAlU4CSKUDJFKBkClAyBSiZApRMAUqmACVTgJIpQMkUoGQKUDIFKJkClEwBSqYAJVOAkilAyRSgZApQMgUomQKUTAFKpgAlU4CSKUDJFKBkClAyBSiZApTsV/a7fr3QtbUSAAAAAElFTkSuQmCC",
+            "imageFileName": "$@Generic___@ProfileAction___CEAAD110DD0A4787B791296DED70A890.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Salvage cycle heads",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "backgroundColor": 4278190080,
+    "items": [
+        {
+            "image": "iVBORw0KGgoAAAANSUhEUgAAAFoAAABaCAYAAAA4qEECAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAVASURBVHgB7ZtNbxtVFIZPEpwPO6FOHAWUTd0iwaJIDRISH0Lgig0rki5ZEX5BwppFW/EDUn5B0lWWTcUKiQqzAlYxCzYsyiCkCKI4cT7qSnY+eF/7DoydcWLH9r0z0nmk2zMznhmr7z0+99x7bkQURVEURVFsMCAxZmtrK+kfz87OliXCRF5oiDmdTCZfrlQq18bGxiZOTk4Sp6enyVb3Dw0NVQcHB8u4/3h4eHgf978ol8sH6IgdcUgkhT47O0vs7OzchFA3KKz0AHYATPH4+PjvTCbzl1gmckIfHR29CnHneiVwGPR48JPNcBMZoenFe3t7b+DwhliAYqfT6adiiZckAnBQgye/jcNrPMfPPIU4/IoY0QcGBmaMTdGiU577Fte2Ybch3D/4FTxv9zsvivP9wLnQHOxGRkZy1Wr1dQj8DkR7F20GAp67F9cbzv17aPkZxP4Dp8/QfoGQP0uEcCp0qVR6DeZriPQpvdUI6eF4DUL9yeNAayYdaHN45jZsFu1jNoi+DfsU71mXCOAsRjMmQ+hNCHQLpx7Ov4HdmJyc9KQLEOezMDm89x5sFpYe/lVYWJmamvpWLOFMaAiyABEeQ+AnEHdB+gA68jHMAjsR7dzAZ1PoQXEHf/KMr/P7+/urED4nPYLv4jtx2LIDEVJeiEWikHUU4G2LEHwRHuiZ8x9p0UpoHjy+FPYgBP0vRqNlEZdv41mKm/bjvdTjdgOJROLZ+Pj472IR50Kb2JxHW4bYH8EypDR4IjqgZkzzyYa8i4Yd9cS8kzF61f+cXozZ5ubExERRLBOJPNoMgMs8Nl46Z1oaXnodwmVDHitAxFJTdlIIej/etegf+16MZ6rigEgIHcQIlTetW2qpItp38OLfxCGRE7pTmM61SglxPS8tOoy/nFaxvx+4zDq6hiLDW3+QDkFGcs+myCS2QkNkzgY3JWRQvAiK3OkzvSCWoePg4OBzDIIPxeTi7QKRVzCwLqNZWSEMEjuhIdaSEbltTIhZhcCcmq9hedQTy8RKaP7sIdb95usQkqlhHnG3ELhWSxORHs5zQiR17/fQSQ/EAbERmlNqI9g54KUrtGZi48n/q3oNS6s4vtvtotVVibzQ9Eyz+JRr85FsyLWSEbkgjoh1etcGFPgBBz+TUzsj8h5t8t078OyH8OylFrdtBKbjxJP6dLzBg3d3d99EzGaJTGzWC0lsYjREW4bYJbOg3wBEu3vRs6xJolzGtZMMOkNcEKvQAbHvMxR08gxrkqlU6kN0UEYcErsYbcT+op17WcVJJpNcTPpAHBPLwRBir0Hst6RxfToMpngzCBfjzR8Ui8X3Dw8Pb9HjWb+UPhPbrIMDnRHbkyvAUFKtVm+Ojo6+B8//RPqM9cGQeTFG/iWuOUiXcPKB99257D6I+hltWIHWFtaq4CyYmowh1/TRBgT4stczNrO+wSr4XOAydzWtu6iIWxHa31pw0T1m08wjaSpHdfg9YesbYawHN9awljg9Pf299BFboePS5Uy/Es5jrFnkpT6r+1Uu36mUNXVFv854buvYJd9brFQqfZ+aR3XCkuM/zdXwVnQibBAWbG3VEmNfM7wK6JgqWgEiW9uQbiu9y+M/9kiiQR5txfauf6t778xgxYFxXurhoaNSVBd4pqPzrlbxnO74Z4FV6js/uUMpK42p2FWpbSMLbCvbsF3xDiNyf8Nitt2ypQOWm8yvB+8LLIn6W8Vqe/VcVVAURVEURVEURVEURVEURVEURVEURVEURVEURVEURVEURVEURVEURVEURVEURVGU+PEvz8t9QCeqIjIAAAAASUVORK5CYII=",
+            "imageFileName": "$@Generic___@MacroAdjustment___EB0A27D7836B44389FF0788F7D0D8343.png",
+            "imageColor": 4294967295,
+            "imageRotation": "None",
+            "isVisible": true,
+            "itemType": "Image",
+            "area": {
+                "x": 0,
+                "y": 0,
+                "width": 100,
+                "height": 100
+            }
+        },
+        {
+            "text": "Move Speed wheel",
+            "originalText": null,
+            "textColor": 4294967295,
+            "fontSize": 5,
+            "fontName": "Brown Logitech Pan Light",
+            "isVisible": true,
+            "itemType": "Text",
+            "area": {
+                "x": 0,
+                "y": 65,
+                "width": 100,
+                "height": 30
+            }
+        }
+    ]
+}
