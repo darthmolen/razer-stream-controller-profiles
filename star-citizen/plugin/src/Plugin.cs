@@ -35,47 +35,70 @@ public sealed class ScTelemetryDeckApplication : ClientApplication
     protected override string GetBundleName() => "";
 }
 
-/// <summary>The deck: one folder whose twelve buttons change with the ship's master mode.</summary>
-public sealed class ShipDeckFolder : PluginDynamicFolder
+/// <summary>
+/// Twelve actions, one per button position. Each shows and presses whatever the open page has at that
+/// position, so they sit directly on a normal profile page.
+/// </summary>
+public sealed class ShipButton : PluginDynamicCommand
 {
-    public ShipDeckFolder()
+    private const int Count = 12;
+
+    public ShipButton()
     {
-        this.DisplayName = "Ship Deck";
-        this.GroupName = "Star Citizen";
+        for (var n = 1; n <= Count; n++)
+        {
+            this.AddParameter($"{n}", $"Ship Button {n}", "Star Citizen");
+        }
     }
 
     private ScTelemetryDeckPlugin Owner => (ScTelemetryDeckPlugin)this.Plugin;
 
-    public override bool Load()
+    protected override bool OnLoad()
     {
-        this.Owner.PageChanged += this.ButtonActionNamesChanged;
-        this.Owner.ButtonChanged += this.CommandImageChanged;
+        this.Owner.PageChanged += this.RedrawAll;
+        this.Owner.ButtonChanged += this.Redraw;
         return true;
     }
 
-    public override bool Unload()
+    protected override bool OnUnload()
     {
-        this.Owner.PageChanged -= this.ButtonActionNamesChanged;
-        this.Owner.ButtonChanged -= this.CommandImageChanged;
+        this.Owner.PageChanged -= this.RedrawAll;
+        this.Owner.ButtonChanged -= this.Redraw;
         return true;
     }
 
-    // All twelve touch buttons belong to the deck; the round Home button leaves the folder.
-    public override PluginDynamicFolderNavigation GetNavigationArea(DeviceType deviceType) => PluginDynamicFolderNavigation.None;
+    protected override string? GetCommandDisplayName(string actionParameter, PluginImageSize imageSize) =>
+        this.LookAt(actionParameter)?.Label;
 
-    public override IEnumerable<string> GetButtonPressActionNames(DeviceType deviceType) =>
-        (this.Owner.Deck?.ButtonIds ?? []).Select(this.CreateCommandName).ToArray();
+    protected override BitmapImage? GetCommandImage(string actionParameter, PluginImageSize imageSize) =>
+        this.LookAt(actionParameter) is { } look ? DeckImage.Draw(look, imageSize) : null;
 
-    public override string? GetCommandDisplayName(string actionParameter, PluginImageSize imageSize) =>
-        this.Owner.Deck?.LookOf(actionParameter)?.Label;
+    protected override void RunCommand(string actionParameter)
+    {
+        if (this.Owner.Deck is { } deck && deck.IdAt(actionParameter) is { } id)
+        {
+            _ = deck.PressAsync(id);
+        }
+    }
 
-    public override BitmapImage? GetCommandImage(string actionParameter, PluginImageSize imageSize) =>
-        this.Owner.Deck?.LookOf(actionParameter) is { } look ? DeckImage.Draw(look, imageSize) : null;
+    private Look? LookAt(string position) =>
+        this.Owner.Deck is { } deck && deck.IdAt(position) is { } id ? deck.LookOf(id) : null;
 
-    public override BitmapImage GetButtonImage(PluginImageSize imageSize) =>
-        DeckImage.Draw(new Look("SHIP DECK", "delapouite_starfighter", Pages.Cyan), imageSize);
+    private void Redraw(string id)
+    {
+        if (this.Owner.Deck?.PositionOf(id) is { } position)
+        {
+            this.ActionImageChanged(position);
+        }
+    }
 
-    public override void RunCommand(string actionParameter) => _ = this.Owner.Deck?.PressAsync(actionParameter);
+    private void RedrawAll()
+    {
+        for (var n = 1; n <= Count; n++)
+        {
+            this.ActionImageChanged($"{n}");
+        }
+    }
 }
 
 internal static class DeckImage

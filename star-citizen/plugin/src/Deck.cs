@@ -14,6 +14,16 @@ public sealed class Deck(Func<string, Task<TriggerGameActionStatus>> trigger, Ac
 
     public IEnumerable<string> ButtonIds => Pages.For(this.Page).Select(b => b.Id);
 
+    /// <summary>The button at a position on the open page, counted from "1" at the top left.</summary>
+    public string? IdAt(string? position) =>
+        int.TryParse(position, out var n) ? this.ButtonIds.ElementAtOrDefault(n - 1) : null;
+
+    public string? PositionOf(string id)
+    {
+        var index = this.ButtonIds.ToList().IndexOf(id);
+        return index < 0 ? null : $"{index + 1}";
+    }
+
     public Look? LookOf(string id)
     {
         if (this.Find(id) is not { } button)

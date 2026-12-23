@@ -6,8 +6,8 @@ Industries or Cloud Imperium Games.
 
 ## What it does
 
-It adds one action, **Star Citizen > Ship Deck**. The action opens a page of twelve buttons that
-follows the ship's master mode: SCM or NAV. Buttons show live state, such as gear up, down or moving.
+It adds twelve actions, **Star Citizen > Ship Button 1** to **12**, one per touch button position
+counted from the top left. Together they form a page that follows the ship's master mode: SCM or NAV. Buttons show live state, such as gear up, down or moving.
 A press sends one game action. The plugin never sends an action by itself.
 
 | Note on a button | Meaning |
@@ -21,9 +21,9 @@ A press sends one game action. The plugin never sends an action by itself.
 
 1. In the game, open Options > Comms, FOIP, VR & Head Tracking. Turn on Game Telemetry and Game
    Telemetry Actions, and set Local Services Access to Local Only.
-2. In the Loupedeck software, drag **Ship Deck** onto a button of the Star Citizen profile.
-3. Press that button. The Home button leaves the deck. Switching to another application also
-   closes it.
+2. In the Loupedeck software, put **Ship Button 1** to **12** on one touch page, in order.
+   [../shipdeck-profile/ProfileInfo.json](../shipdeck-profile/ProfileInfo.json) is a profile with
+   that page filled in.
 
 ## Data
 

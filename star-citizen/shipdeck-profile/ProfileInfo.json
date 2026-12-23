@@ -1,0 +1,346 @@
+{
+    "$type": "Loupedeck.Service.ApplicationProfile, LoupedeckService",
+    "name": "36309710D7184369BFEFD92819E64790",
+    "profileFlags": "None",
+    "displayName": "SC - Shipdeck",
+    "description": null,
+    "deviceType": "Loupedeck40",
+    "applicationName": "starcitizen",
+    "nativePluginName": null,
+    "hasNativePlugin": false,
+    "additionalNativePluginNames": [
+        "ScTelemetryDeck",
+        "VSCode",
+        "DefaultWin"
+    ],
+    "lastModifiedTimeUtc": "2026-12-23T12:43:23.4643667Z",
+    "profileSettings": {
+        "$type": "Loupedeck.DictionaryNoCase`1[[System.String, System.Private.CoreLib]], PluginApi"
+    },
+    "actionImages90": null,
+    "actionImages60": null,
+    "wheelImages": null,
+    "actionColors": null,
+    "layout": {
+        "$type": "Loupedeck.Service.ProfileLayout20, LoupedeckService",
+        "deviceType": "Loupedeck40",
+        "profileFlags": "None",
+        "layoutModes": [
+            {
+                "$type": "Loupedeck.Service.ProfileLayoutMode20, LoupedeckService",
+                "deviceType": "Loupedeck40",
+                "modeName": "main",
+                "parentModeName": null,
+                "actions": null,
+                "dynamicButtonPages": null,
+                "dynamicEncoderPages": null,
+                "touchPages": [
+                    {
+                        "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+                        "name": "2E43646D06F34A6E948502BC6CB57DA9",
+                        "displayName": "Ship",
+                        "description": null,
+                        "controls": [
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___1",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___2",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___3",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___4",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___5",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___6",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___7",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___8",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___9",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___10",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___11",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": "$ScTelemetryDeck___ScTelemetryDeck.ShipButton___12",
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null
+                            }
+                        ],
+                        "dynamicPageName": null,
+                        "dynamicPagePluginName": null,
+                        "dynamicPageNumber": 0
+                    }
+                ],
+                "encoderPages": [
+                    {
+                        "$type": "Loupedeck.Service.ProfileLayoutEncoderPage, LoupedeckService",
+                        "name": "693F749AE9F14F95BAEF2DB3A57A72C8",
+                        "displayName": "Dial Page (1)",
+                        "description": null,
+                        "controls": [
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            },
+                            {
+                                "$type": "Loupedeck.Service.ProfileLayoutEncoder, LoupedeckService",
+                                "pressAction": null,
+                                "fnPressAction": null,
+                                "rotateAction": null,
+                                "fnRotateAction": null
+                            }
+                        ],
+                        "dynamicPageName": null,
+                        "dynamicPagePluginName": null,
+                        "dynamicPageNumber": 0
+                    }
+                ],
+                "wheelPages": [
+                    {
+                        "$type": "Loupedeck.Service.ProfileLayoutWheelPage, LoupedeckService",
+                        "name": "ED250A062580462B89A2017DCBAB4AC0",
+                        "displayName": "Clock",
+                        "description": null,
+                        "templateName": "WheelToolAnalogClock",
+                        "parameters": {
+                            "$type": "Loupedeck.StringDictionaryNoCase, PluginApi",
+                            "actions": "$@Generic___@ButtonClock",
+                            "adjustment": "$@Generic___@MouseWheel"
+                        }
+                    }
+                ],
+                "workspaces": [
+                    {
+                        "$type": "Loupedeck.Service.ProfileLayoutWorkspace20, LoupedeckService",
+                        "name": "94FF12B6AEF1433A93265FBA6FA584CE",
+                        "displayName": "Workspace (1)",
+                        "description": null,
+                        "touchPageNames": [
+                            "2E43646D06F34A6E948502BC6CB57DA9"
+                        ],
+                        "encoderPageNames": [
+                            "693F749AE9F14F95BAEF2DB3A57A72C8"
+                        ],
+                        "wheelPageNames": [
+                            "ED250A062580462B89A2017DCBAB4AC0"
+                        ],
+                        "activationActions": []
+                    }
+                ],
+                "homeWorkspaceName": "94FF12B6AEF1433A93265FBA6FA584CE"
+            }
+        ],
+        "roundPage": {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "5878E32C7E95464EA9F0220531897FFD",
+            "displayName": "",
+            "description": null,
+            "controls": [
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+        },
+        "squarePage": {
+            "$type": "Loupedeck.Service.ProfileLayoutButtonPage, LoupedeckService",
+            "name": "AEE2566FA22A4EBC931F6A469C962C15",
+            "displayName": "",
+            "description": null,
+            "controls": [
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                },
+                {
+                    "$type": "Loupedeck.Service.ProfileLayoutButton, LoupedeckService",
+                    "pressAction": null,
+                    "fnPressAction": null
+                }
+            ],
+            "dynamicPageName": null,
+            "dynamicPagePluginName": null,
+            "dynamicPageNumber": 0
+        }
+    },
+    "macroCommands": [],
+    "macroAdjustments": [],
+    "profileCommands": [],
+    "profileAdjustments": [],
+    "conversionHistory": "2026-12-23T12:43:23.4772967Z bg 6.4.1.3246\r\n2026-12-23T12:43:23.4823757Z bh 6.4.1.3246\r\n",
+    "packageName": null,
+    "packageVersion": null,
+    "profileActions": []
+}

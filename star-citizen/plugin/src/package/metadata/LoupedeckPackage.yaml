@@ -3,7 +3,7 @@ name: ScTelemetryDeck
 displayName: SC Telemetry Deck (unofficial)
 description: Live ship buttons for Star Citizen. Unofficial fan project, not endorsed by Cloud Imperium Games.
 pluginFileName: ScTelemetryDeckPlugin.dll
-version: 0.1.0
+version: 0.2.0
 author: darthmolen
 supportPageUrl: https://github.com/darthmolen/razer-stream-controller-profiles/issues
 pluginFolderWin: bin

@@ -32,6 +32,19 @@ public sealed class DeckTests(ITestOutputHelper output)
     }
 
     [Fact]
+    public void A_button_position_shows_whatever_the_open_page_has_there()
+    {
+        var deck = new Deck(_ => Task.FromResult(TriggerGameActionStatus.Ok), () => { }, _ => { });
+        deck.Update(Ship());
+        Assert.Equal("coupled", deck.IdAt("9"));
+        deck.Update(Ship(VehicleMasterMode.Navigation));
+        Assert.Equal("landing", deck.IdAt("9"));
+        Assert.Equal("9", deck.PositionOf("landing"));
+        Assert.Null(deck.PositionOf("coupled"));
+        Assert.All(new[] { "0", "13", "", null }, p => Assert.Null(deck.IdAt(p)));
+    }
+
+    [Fact]
     public void Nothing_is_sent_offline_on_foot_or_for_a_part_the_ship_lacks()
     {
         var wings = Pages.For(Page.Scm).Single(b => b.Id == "wings");
